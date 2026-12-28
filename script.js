@@ -1024,3 +1024,31 @@ window.addEventListener("load", function() {
     console.log("Page fully loaded.");
 
 });
+particlesJS("particles-js", {
+    particles: {
+        number: {
+            value: 60
+        },
+        color: {
+            value:"#0e0bb8"
+        },
+        shape: {
+            type: "star"
+        },
+        opacity: {
+            value: 1.0
+        },
+        size: {
+            value: 2
+        },
+        move: {
+            enable: true,
+            speed: 3
+        },
+        onhover:{
+            enable: true,
+            mode:"repulse"
+
+        }
+    }
+});

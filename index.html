@@ -10,12 +10,14 @@
 
     <link rel="stylesheet" href="style.css">
 
-    <script src="script.js" defer></script>
+    
 </head>
 
 <body>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <div id="particles-js"></div>
 
-    
+    <script src="script.js" defer></script>
     <header>
         <h1> Campus Canteen</h1>
         <p>Savor every bite </p>
@@ -39,7 +41,23 @@
             <h2>CAMPUS CANTEEN</h2>
 
             <p>
-                OFFERING THE FOOD IS A WAY OF OFFERING YOUR HEART....!
+                <span id="typewriter"></span>
+                <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+
+    <script>
+        var app = document.getElementById('typewriter');
+
+        var typewriter = new Typewriter(app, {
+            loop: true,
+            delay: 75
+        });
+
+        typewriter
+            .typeString(' OFFERING THE FOOD IS A WAY OF OFFERING YOUR HEART....!')
+            .pauseFor(1000)
+            .deleteAll()
+            .start();
+    </script>
             </p>
 
             <button onclick="welcomeMessage()">
